@@ -1,0 +1,45 @@
+# Python and development environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+tests/.pytest_tmp/
+.venv/
+venv/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.idea/
+.vscode/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+*.pem
+*.key
+.aws/
+.codex/
+
+# Local inputs and reports: never publish operational data by default
+data/
+log/
+logs/
+research/
+output/
+reports/
+*.csv
+*.tsv
+*.xlsx
+*.xlsm
+*.xltx
+*.xltm
+*.xls
+*.xlsb
+*.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
